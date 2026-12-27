@@ -1,0 +1,35 @@
+*{box-sizing:border-box}
+body{margin:0;background:#101419;color:#f5f4ed;font:16px 'Segoe UI',sans-serif;--a:#5ce8cf;--b:#ffa870;--line:#364047}
+header,main{max-width:1160px;margin:auto;padding:0 24px}
+header,.row,#setup,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{height:80px;border-bottom:1px solid var(--line)}
+strong{font-size:25px;letter-spacing:-1px}
+i,small,.a{color:var(--a)}.b{color:var(--b)}
+button,input,select{background:#242c34;border:1px solid #434c56;color:inherit;padding:10px 16px;border-radius:8px;font:bold 15px inherit;font-family:inherit;font-weight:600;font-size:15px;cursor:pointer}
+input{width:160px;cursor:text}nav button{background:none;border:none;color:#b1bac1}
+button:hover,select:hover{outline:2px solid white}
+.active,.go{background:#dbfa78;color:#152019}
+#setup{padding:22px 0}
+small,label,code,td,th{font:14px Consolas,monospace}
+label,th{color:#b4bec6}label>*{margin-left:10px}
+article,.panel{background:#1b222a;border:1px solid var(--line);border-radius:16px;padding:22px;margin:14px 0}
+.grid{display:grid;grid-template-columns:1fr .94fr 1fr;gap:16px}
+article{border-top:4px solid currentColor}
+h1,h2,p{margin:8px 0 14px}h1{font-size:36px;letter-spacing:-1px}
+.big{font:bold 58px Consolas;letter-spacing:-3px}
+.track{display:flex;gap:3px;margin:12px 0 20px}
+.track span{background:currentColor;height:15px;flex:1;border-radius:2px}
+.track .off{background:#39434e}
+.center{text-align:center;background:#e6e5d9;color:#1b222a}
+.center label{color:#38434b}
+.badge{padding:9px 12px;background:#101419;border-radius:8px;font:bold 16px Consolas}
+.timeline{display:grid;grid-template-columns:repeat(30,1fr);gap:4px;margin:14px 0}
+.timeline button{padding:6px 0;font:13px Consolas;color:#101419;background:#919ba4;border:0;border-radius:4px}
+.timeline .a{background:var(--a)}.timeline .b{background:var(--b)}
+.timeline .future{background:#313b46;color:#c5cbd0}
+.timeline .focus{outline:2px solid white;outline-offset:1px}
+table{width:100%;border-collapse:collapse;text-align:left}td,th{padding:13px;border-bottom:1px solid var(--line)}
+td{font-size:16px}tbody tr:hover{background:#29343e}
+.bar{display:inline-block;background:currentColor;height:9px;border-radius:3px;margin-right:12px}
+pre{white-space:pre-wrap;color:var(--a)}
+@media(max-width:850px){header{height:auto}.grid{grid-template-columns:1fr}.timeline{grid-template-columns:repeat(10,1fr)}.panel{overflow:auto}}

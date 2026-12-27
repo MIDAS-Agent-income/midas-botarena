@@ -1,0 +1,21 @@
+# Only allow reviewed entry files.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/NOTICE
+!/main.ts
+!/test.cjs
+!/game/
+/game/*
+!/game/index.html
+!/game/engine.js
+!/game/ui.js
+!/game/style.css
+!/vendor/
+/vendor/*
+!/vendor/makefun-game.ts
+!/screenshots/
+/screenshots/*
+!/screenshots/[0-3].png
